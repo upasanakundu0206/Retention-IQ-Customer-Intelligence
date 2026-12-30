@@ -1,0 +1,7 @@
+step,rows,revenue
+raw input,1067371,19287250.57
+exact duplicate row,-34335,-431716.87
+non-product code,-5801,71865.37
+zero or negative price,-5963,-0.0
+missing Customer ID,-227089,-2568806.36
+clean output,794183,16358592.71

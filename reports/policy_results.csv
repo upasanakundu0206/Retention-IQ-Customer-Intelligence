@@ -1,0 +1,4 @@
+policy,targeted,true_churners,spent,net_profit,roi
+A. Heuristic,333,239,4995.0,-4995.0,-1.0
+B. Churn-only,333,263,4995.0,-4993.35375,-0.9996704204204204
+C. Expected value,333,118,4995.0,4697.407500000001,0.9404219219219222
